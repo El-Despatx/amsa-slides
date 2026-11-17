@@ -1,5 +1,5 @@
 ---
-subtitle: "Week 9: Virtualization 101"
+subtitle: "Week 8: Virtualization 101"
 format: revealjs
 ---
 
