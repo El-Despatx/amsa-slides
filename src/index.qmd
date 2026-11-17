@@ -18,8 +18,8 @@ Welcome to **AMSA 2026-2027**, here you’ll find all the lecture slides and res
 -   [Week 5: Memory Layout and Swap + PRAC 3.1](weeks/week-5.qmd)
 -   [Week 5: Users, permissions and quotas + PRAC 3.2](weeks/week-6.qmd)
 -   [Week 5: RAM disks and tmpfs + PRAC 3.3](weeks/week-7.qmd)
+-   [Week 8: Virtualization 101](weeks/week-9.qmd)
 <!-- 
--   [Week 9: Virtualization 101](weeks/week-9.qmd)
 -   [Week 10: Dockerfile & DockerHub](weeks/week-10.qmd)
 -   [Week 11: Docker Compose: Orchestrating containers](weeks/week-11.qmd)
 -   [Week 12: AWS Intro and services](weeks/week-12.qmd)
@@ -48,7 +48,8 @@ Having said that, we encourage you to give it a try and show us the results, we'
 -   [Week 5: Change the swapiness of your computer](weeks/week-5.qmd#extra)
 -   [Week 5: Make tmpfs use the SWAP](weeks/week-6.qmd#extra)
 -   [Week 5: Quota's extras](weeks/week-7.qmd#extra)
-<!-- -   [Week 9: Run a wordpress webpage using containers](weeks/week-9.qmd#extra)
+-   [Week 8: Run a wordpress webpage using containers](weeks/week-9.qmd#extra)
+<!-- 
 -   [Week 10: Dockerfile extras](weeks/week-10.qmd#extra)
 -   [Week 11: Docker Compose extras](weeks/week-11.qmd#extra)
 -   [Week 12: AWS Intro and services](weeks/week-12.qmd#extra)
@@ -56,14 +57,16 @@ Having said that, we encourage you to give it a try and show us the results, we'
 
 ## 📚 Resources
 
-<!-- -   [November Simulation Exam and Notes](resources/exam.qmd)
+<!-- 
+-   [November Simulation Exam and Notes](resources/exam.qmd)
 -   [November 2025 exam](resources/exams/november/2025.md)
 -   [November 2025 retake exam](resources/exams/november/2025-retake.md) -->
 -   [Guia docent](https://guiadocent.udl.cat/html/2026-27_102013)
 -   [Setting up the subject's virtual machine and git brief](resources/vm_git.qmd)
 -   [Python Resources for Beginners](resources/python.qmd)
 -   [AMSATOP Documentation](https://lleida.amsa.udl.cat/docs)
-<!-- -   [Docker Commands](resources/docker.qmd)
+-   [Docker Commands](resources/docker.qmd)
+<!-- 
 -   [AWS Academy Lab Steps](resources/aws_academy.qmd)
 -   [AWS Cli Auth](resources/aws_cli.qmd)
 -   [January Exam Reference](resources/exam_jan.qmd) -->

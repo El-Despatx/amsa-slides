@@ -74,7 +74,7 @@ Import a OVA into virtualbox
 
 # Containers {.smaller}
 
-This feature we're looking for is called `containers`, and it isn't named like this on the linux kernel, but it's a mix of various features of the linux kernel called `namespaces` , `cgroups v2` and `overlay filesystems`. 
+This feature we're looking for is called `containers`, and it isn't named like this on the linux kernel, but it's a mix of various features of the linux kernel called `namespaces` , `cgroups v2` and `overlayfs (overlay filesystem)`. 
 
 ::: {.callout-warning title="Learn More!"}
 LWN.net has some [great articles talking about namespaces and cgroups](https://lwn.net/Articles/531114/)
@@ -99,7 +99,7 @@ Describe the container that I would live to have (A file called Dockerfile), tha
 :::
 
 ::: {.callout-note title="Step 2: Opcional"}
-From this description, build an **image** (you can see an image like a .ova on VirtualBox).
+From this description, build an **image** (you can "imagine" an image like a .ova on VirtualBox).
 :::
 
 ::: {.callout-tip title="Step 3"}
@@ -155,7 +155,7 @@ The tools that allow to create, and execute images are called container engines,
 
 - If you need faster deployment and execution, use containers.
 
-- You’ll probably use containers most of the time (except when doing "strange" work and you want max. security)
+- You'll probably use containers most of the time (except when doing "strange" work and you want max. security)
 
 
 ## Let's see the results on action
@@ -165,7 +165,7 @@ The tools that allow to create, and execute images are called container engines,
   
 # Quizz {.smaller}
   
-  - How can I run a container engine in windows? And on Mac?
+  - How can I run a container engine in windows? And on MacOS?
   - If I have a macbook m4 (aarch-64), can I run an image build from my machine (x86)??
   - If I build an image with one container engine, can I run it on a different one?
   
