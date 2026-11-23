@@ -15,7 +15,7 @@ format:
 Not because the tasks themselves are hard, but because understanding what the problem is asking can be tricky.
 You'll need to be familiar with certain networking concepts before you begin. We’ve linked the relevant resources below. If you feel lost at any point, please email us or stop by our office, we're here to help.
 
-**SO PLEASE MAKE SURE TO READ THE ENTIRE DOCUMENT CAREFULLY AND UNDERSTAND WHAT WE’RE ASKING YOU TO DO**
+**SO, PLEASE, MAKE SURE TO READ THE ENTIRE DOCUMENT CAREFULLY AND UNDERSTAND WHAT WE'RE ASKING YOU TO DO**
 :::
 
 ## 1. Introduction
@@ -34,7 +34,7 @@ There are lots of different behaviours for APIs (and we'll explain how ours work
 
 ## 2. Delivery
 
-*Accept the assignment in Github Classroom, [following the link](https://classroom.github.com/a/5dUv_d7Z)*
+_Fork the template of the assignment in Github, following the [link](https://github.com/amsa-26-27-lleida/cloud-template)_
 
 To complete this activity, you must do the following for each sub-delivery (PRAC-4.1, PRAC-4.2, PRAC-4.3 and PRAC-4.4):
 
@@ -60,7 +60,7 @@ Since building the users API yourself is outside the scope of this subject, the 
 
 ### Repository template
 
-When you join the Github Classroom activity with the link provided on Step 2, a remote repository is automatically created for you to work on this assignment. This repository will already contain all the python code of the API, below are the details of what comes with the repo:
+The repository template (that you forked on step 2) will already contain all the python code of the API, below are the details of what comes with the repo:
 
 1.  It has everything needed to serve the API. 
 
@@ -70,11 +70,11 @@ When you join the Github Classroom activity with the link provided on Step 2, a 
 
 How does our API work? First, [you have to setup your environment and start the server, see section 6](act-4.qmd#sec-setup).
 
-By default, the server listens for HTTP connections on port `8000`. Be aware that, this means that if you're running it on your pc (without any container), you can access it via `http://localhost:8000` on your browser. If you're running it on a conainer, you'll need to map the port of the container to your host so you can access it on your browser (see [how to map it on our reference cheatsheet](https://amsa.lol/resources/docker.html#run-a-container-given-an-image-advanced)).
+By default, the server listens for HTTP connections on port `8000`. Be aware that, this means that if you're running it on your pc (without any container), you can access it via `http://localhost:8000` on your browser. If you're running it on a conainer, you'll need to map the port of the container to your host so you can access it on your browser (see [how to map it on our reference cheatsheet](https://lleida.amsa.udl.cat/resources/docker.html#run-a-container-given-an-image-advanced)).
 
 The API, exposes three "endpoints", let's see them:
 
-  - (`GET /docs`) Documentation: Returns an html file (the type of files that your browser knows how to show/paint on the screen), that allows us to easily call the other two endpoints of the API. [^1]
+  - (`GET /docs`) Documentation: Returns an html file (a format that your browser knows how to show/paint on the screen), that allows us to easily call the other two endpoints of the API. [^1]
   - (`POST /users`) Create a user given:
 
     - A username
@@ -122,15 +122,17 @@ Keep in mind that if you’re running everything on `localhost` (which is likely
 ## 5. Tasks
 ### Prac-4.1: "Dockerizing" the API
 
-Your main objective is to **"dockerize" the API**. That's it, we keep it simple this week. So you should write a `Dockerfile` to run the `users API http server` inside a container. The rules are the following:
+Your main objective is to **"dockerize" the API**. That's it, we keep it simple this week. So you should write a `Dockerfile` that allows us to build an OCI image, so we can then run the `users API http server` inside a container. The rules are the following:
 
 - Keep in mind that the command you must run inside the Docker container is *uv run fastapi run*, and that **dependencies must be synced** before (this means the virtual environment should be created before doing the `uv run`).
 - You must only use the sqlitedb database! This means that, in prac-4.1, you don't have to `docker run` with custom env variables, just the default ones!.
 - Remember to map the container’s port to a port on your host machine, otherwise, the server will remain isolated inside the container and you won’t be able to access it from your host.
 - If you have any questions about what you’re allowed to do in the Dockerfile, please ask the teachers.
 
-Your goal should be to make the resulting image as **small as possible**, as that's what good developers should do!
+Your goal should be to make the resulting image as **small/minimal as possible**, as that's what good developers should do!
 
+
+<!--
 ### Prac-4.2: Moving to Docker Compose 
 Your objective is to **switch the API's db to a postgresql, and communicate it through Docker compose** 
 
@@ -344,10 +346,12 @@ You can also use other "cheaper" services like for example [Aurora Serverless V2
 
 [^7]: Our current configuration, which has sh*t specifications, costs us 183.60 USD per year, which are 15.3 USD per month! 💀
 
+-->
+
 ## 6. Setting up the server! {#sec-setup}
 ### Cloning the repository and set it up:
 
-Remember that, once you entered the Github Classroom on [section 2](act-4.qmd#delivery), you will have to clone your repository with:
+Once you've the template code [(see: section 2)](act-4.qmd#delivery), you will have to clone your repository with:
 
 ```bash
 git clone <ssh_address_of_your_git_repository>
@@ -382,12 +386,12 @@ Your final score will come from various parts:
 ## 8. Rules
 
 1.  It is **forbidden to modify our python code (the given API)**. It has everything you need and there's no need to modify it. If you feel like modifying the code would make something better, **contact the teachers before doing so**.
-2.  In the `Dockerfile` for the user API, the dependencies must be installed in the Docker, not in runtime
+2.  On the `Dockerfile` for the user API, you've to configure it so the dependencies are saved within the OCI image, not downloaded on RUNTIME...
 3.  If you are a group of 2, both of you must contribute to the repository with at least 1 commit.
 
 ## 9. Resources
 
--   [Docker Commands Reference](https://amsa.lol/resources/docker.html)
+-   [Docker Commands Reference](https://lleida.amsa.udl.cat/resources/docker.html)
 -   [What are Restful APIs?](https://restfulapi.net)
 -   [Docker for beginners](https://docker-curriculum.com)
 -   [Docker compose quickstart](https://docs.docker.com/compose/gettingstarted/)
