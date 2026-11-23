@@ -1,5 +1,5 @@
 ---
-subtitle: "Week 10: Dockerfile & DockerHub"
+subtitle: "Week 9: Dockerfile & DockerHub"
 format: revealjs
 ---
 
