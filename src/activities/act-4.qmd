@@ -36,7 +36,7 @@ There are lots of different behaviours for APIs (and we'll explain how ours work
 
 _Fork the template of the assignment in Github, following the [link](https://github.com/amsa-26-27-lleida/cloud-template)_
 
-To complete this activity, you must do the following for each sub-delivery (PRAC-4.1, PRAC-4.2, PRAC-4.3 and PRAC-4.4):
+To complete this activity, you must do the following:
 
 1.  Deliver **a link to your Github repository** on the virtual campus activity.
 
@@ -132,7 +132,6 @@ Your main objective is to **"dockerize" the API**. That's it, we keep it simple 
 Your goal should be to make the resulting image as **small/minimal as possible**, as that's what good developers should do!
 
 
-<!--
 ### Prac-4.2: Moving to Docker Compose 
 Your objective is to **switch the API's db to a postgresql, and communicate it through Docker compose** 
 
@@ -156,6 +155,7 @@ Also, you can connect to the database and query the tables! See [this cheatsheet
 Feel free to use PostgreSQL 18 or 18.1 (there’s no meaningful difference for our use case).
 :::
 
+<!--
 ### Prac-4.3: Using AWS ECR and ECS
 
 #### Deliverable
