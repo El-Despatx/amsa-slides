@@ -50,7 +50,7 @@ And now, start an AWS environment, click on **▶️Start Lab** !:
 
 The first time you run the lab (or after resetting it), you'll need to execute the command we provided. This will automatically create the resources required for PRAC-4.3 and PRAC-4.4, so you don’t have to create them manually.
 
-Simply copy the command and paste it into the terminal:
+Simply copy this command:
 ```bash
 git clone https://github.com/El-Despatx/cloud-formation-prac-4.git template && cd template && aws cloudformation deploy \
   --stack-name amsa2526 \
@@ -60,7 +60,15 @@ git clone https://github.com/El-Despatx/cloud-formation-prac-4.git template && c
 
 Make sure the lab is running (the indicator in the top-left corner should show `AWS 🟢`, not `AWS 🔴`):
 
-![](/resources/images/aws-academy/step-7-stack-created.png)
+And then do the following for generating the resources:
+
+![](/resources/images/aws-academy/v2/step_1.png)
+
+![](/resources/images/aws-academy/v2/step_2.png)
+
+![](/resources/images/aws-academy/v2/step_3.png)
+
+![](/resources/images/aws-academy/v2/step_4.png)
 
 ::: {.callout-important title="**Wait! 🚨**"}
 **Wait for the command to finish, or the resources won't be created successfully!**
