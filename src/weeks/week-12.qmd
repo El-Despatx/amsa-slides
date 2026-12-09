@@ -1,5 +1,5 @@
 ---
-subtitle: "Week 12: AWS Networking, EC2, ECS and ECR"
+subtitle: "Week 11: AWS Networking, EC2, ECS and ECR"
 format: revealjs
 ---
 

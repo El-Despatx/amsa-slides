@@ -155,7 +155,6 @@ Also, you can connect to the database and query the tables! See [this cheatsheet
 Feel free to use PostgreSQL 18 or 18.1 (there’s no meaningful difference for our use case).
 :::
 
-<!--
 ### Prac-4.3: Using AWS ECR and ECS
 
 #### Deliverable
@@ -289,6 +288,8 @@ Please, be aware to create the task with the less usage of resources possible!
 ##### 6) Test the Service!
 
 You should be able to access the public IP that Amazon assigned to your task on port `8000` and view the `/docs` page.
+
+<!--
 
 ### Prac-4.4: Merging it with AWS RDS!
 
