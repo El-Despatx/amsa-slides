@@ -1,5 +1,5 @@
 ---
-subtitle: "Week 13: AWS RDS"
+subtitle: "Week 12: AWS RDS"
 format: revealjs
 ---
 

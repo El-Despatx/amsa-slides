@@ -289,8 +289,6 @@ Please, be aware to create the task with the less usage of resources possible!
 
 You should be able to access the public IP that Amazon assigned to your task on port `8000` and view the `/docs` page.
 
-<!--
-
 ### Prac-4.4: Merging it with AWS RDS!
 
 #### Deliverable
@@ -346,8 +344,6 @@ Please note that this is a "playground" lab. In a real production environment, y
 You can also use other "cheaper" services like for example [Aurora Serverless V2](https://docs.aws.amazon.com/AmazonRDS/latest/AuroraUserGuide/aurora-serverless-v2.html)
 
 [^7]: Our current configuration, which has sh*t specifications, costs us 183.60 USD per year, which are 15.3 USD per month! 💀
-
--->
 
 ## 6. Setting up the server! {#sec-setup}
 ### Cloning the repository and set it up:
