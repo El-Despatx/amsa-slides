@@ -74,7 +74,7 @@ When you join the Github Classroom activity with the link provided on Step 2, a 
 
 1.  It already has `amsatop` library added.
 2.  A class `AmsaTop` with a function to be implemented for each sub-delivery located on `amsatop_solution.py`. **Here is where we expect you to write your code**.
-3.  Unit tests we've made for you to have some guidance (which are not exactly the same tests we're going to use to evaluate your project but they will be similar). Passing the provided tests on the [Ubuntu VM](https://amsa.lol/#resources) is a very good indicator that you're doing it right.
+3.  Unit tests we've made for you to have some guidance (which are not exactly the same tests we're going to use to evaluate your project but they will be similar). Passing the provided tests on the [Ubuntu VM](https://lleida.amsa.udl.cat/#resources) is a very good indicator that you're doing it right.
 4.  A `README.md` file where you'll have instructions on how to run the provided tests and linter, and how to set up the python environment.
 
 ## 5. Tasks
@@ -450,7 +450,7 @@ Keep in mind that the first two items (tests and linter) can be automatically ve
 1.  **No external python libraries** can be used, only `amsatop` and built-in libraries are allowed (e.g `os`, `typing`).
 2.  It is **forbidden to make python execute a Linux command** that will provide the information about processes.
 3.  The process information needed can **only be obtained by reading the contents of `/proc` and parsing it out** (remember you have [helpers](https://lleida.amsa.udl.cat/docs/_apidoc/amsatop.utils.html) for that).
-4.  Make sure the tests are passing on the [Ubuntu VM](https://amsa.lol/#resources), we'll pass them on the VM too.
+4.  Make sure the tests are passing on the [Ubuntu VM](https://lleida.amsa.udl.cat/#resources), we'll pass them on the VM too.
 5.  If you are a group of 2, both of you must contribute to the repository with at least 1 commit.
 
 ## 9. Resources

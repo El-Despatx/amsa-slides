@@ -26,9 +26,9 @@ format:
 
 We can split the command reference between the following ones:
 
-- [Docker Commands](https://amsa.lol/resources/docker.html)
-- [Docker File Syntax](https://amsa.lol/weeks/week-10.html#/dockerfile)
-- [Docker Compose Commands](https://amsa.lol/weeks/week-11.html#/some-more-commands)
+- [Docker Commands](https://lleida.amsa.udl.cat/resources/docker.html)
+- [Docker File Syntax](https://lleida.amsa.udl.cat/weeks/week-10.html#/dockerfile)
+- [Docker Compose Commands](https://lleida.amsa.udl.cat/weeks/week-11.html#/some-more-commands)
 - [Docker Compose Syntax (services)](https://docs.docker.com/reference/compose-file/services/)
 
 # Exam Style

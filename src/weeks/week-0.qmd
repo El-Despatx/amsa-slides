@@ -254,7 +254,7 @@ We recommend keeping this option enabled since it will be easier to import the v
 
 ## Import the `.ova` {.smaller}
 
-**Download the Virtual Machine** from the subject's [website](amsa.lol) **if you haven't already done so**. Once the download is finished, **double click on the file** and a window will appear to import it on VirtualBox. Just click on `Finish` and **wait for the VM to be imported**.
+**Download the Virtual Machine** from the subject's [website](lleida.amsa.udl.cat) **if you haven't already done so**. Once the download is finished, **double click on the file** and a window will appear to import it on VirtualBox. Just click on `Finish` and **wait for the VM to be imported**.
 
 ![](figures/week-0/import-vbox.png){fig-align="center"}
 
