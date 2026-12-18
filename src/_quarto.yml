@@ -89,6 +89,10 @@ website:
           text: "Python Resources for Beginners"
         - href: https://lleida.amsa.udl.cat/docs
           text: "AMSATOP Documentation"
+        - href: resources/aws_academy.qmd
+          text: "AWS Academy Lab Steps"
+        - href: resources/aws_cli.qmd
+          text: "AWS CLI Authentication"
 
 title: "AMSA"
 
